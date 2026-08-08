@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>👑 MCA DRAMA PRO - Mobile Key Generator</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#111116">
+    <link rel="stylesheet" href="style.css">
+    <!-- CryptoJS for standalone offline mobile crypto execution -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="mobile-container">
+        <!-- 3D Header -->
+        <header class="header">
+            <h1 class="title-3d">👑 MCA DRAMA PRO</h1>
+            <p class="subtitle">MOBILE ADMIN KEY GENERATOR</p>
+        </header>
+
+        <!-- Configuration Card -->
+        <div class="card">
+            <h2 class="card-title">📋 Key Configuration</h2>
+            
+            <div class="form-group">
+                <label for="hwid">User Hardware ID (HWID):</label>
+                <input type="text" id="hwid" placeholder="Paste User HWID (e.g. 9672-5575-6717-67C2)" autocomplete="off" spellcheck="false">
+            </div>
+
+            <div class="form-group">
+                <label for="duration">Duration Preset:</label>
+                <select id="duration">
+                    <option value="3">3 Days Trial (តេស្ត ៣ ថ្ងៃ)</option>
+                    <option value="7">7 Days Trial (តេស្ត ៧ ថ្ងៃ)</option>
+                    <option value="30" selected>1 Month License (ប្រើប្រាស់ ៣០ ថ្ងៃ)</option>
+                    <option value="90">3 Months License (ប្រើប្រាស់ ៩០ ថ្ងៃ)</option>
+                    <option value="365">1 Year License (ប្រើប្រាស់ ៣៦៥ ថ្ងៃ)</option>
+
+                    <option value="LIFETIME">Lifetime License (ប្រើប្រាស់មួយជីវិត)</option>
+                    <option value="CUSTOM">Custom Days (កំណត់ចំនួនថ្ងៃដោយសេរី)</option>
+                </select>
+            </div>
+
+            <div class="form-group" id="custom-days-group" style="display: none;">
+                <label for="customDays">Custom Days:</label>
+                <input type="number" id="customDays" value="14" placeholder="Enter custom days (e.g. 14, 45, 60)">
+            </div>
+        </div>
+
+        <!-- Generated Result Card -->
+        <div class="card">
+            <h2 class="card-title">🔑 Generated License Key</h2>
+            
+            <div class="form-group">
+                <input type="text" id="resultKey" class="key-output" readonly placeholder="Generated Key will appear here...">
+            </div>
+
+            <div class="button-group">
+                <button id="btnCopy" class="btn btn-copy" disabled>📋 Copy Key</button>
+                <button id="btnShareTelegram" class="btn btn-share" disabled>✈️ Share Telegram</button>
+            </div>
+        </div>
+
+        <!-- Main Action Button -->
+        <button id="btnGenerate" class="btn btn-generate">⚡ GENERATE LICENSE KEY NOW</button>
+
+        <footer class="footer">
+            <p>iOS & Android Compatible Engine • 24/7 Mobile Admin Access</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
